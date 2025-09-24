@@ -1,0 +1,100 @@
+[
+  {
+    "imdbID": "tt0111161",
+    "Title": "The Shawshank Redemption",
+    "Year": "1994",
+    "Language": "English",
+    "Director": "Frank Darabont",
+    "Actors": "Tim Robbins, Morgan Freeman",
+    "Genre": "Drama",
+    "Plot": "Two imprisoned men bond over years, finding solace and eventual redemption through acts of common decency.",
+    "Poster": "https://m.media-amazon.com/images/I/51NiGlapXlL._AC_.jpg",
+    "Trailer": "https://www.youtube.com/embed/NmzuHjWmXOc?"
+  },
+  {
+    "imdbID": "tt1375666",
+    "Title": "Inception",
+    "Year": "2010",
+    "Language": "English",
+    "Director": "Christopher Nolan",
+    "Actors": "Leonardo DiCaprio, Joseph Gordon-Levitt, Ellen Page",
+    "Genre": "Sci-Fi, Action",
+    "Plot": "A thief who enters the dreams of others must perform the impossible task of planting an idea.",
+    "Poster": "https://m.media-amazon.com/images/I/81p+xe8cbnL._AC_SY679_.jpg",
+    "Trailer": "https://www.youtube.com/embed/YoHD9XEInc0"
+  },
+  {
+    "imdbID": "tt1954470",
+    "Title": "Queen",
+    "Year": "2013",
+    "Language": "Hindi",
+    "Director": "Vikas Bahl",
+    "Actors": "Kangana Ranaut, Rajkummar Rao, Lisa Haydon",
+    "Genre": "Comedy, Drama",
+    "Plot": "A young woman sets out on a solo honeymoon trip after her marriage is canceled.",
+    "Poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLnkRvP_IC8sRLi1Db6pLrNPrF9J0nvTfN6A&s",
+    "Trailer": "https://www.youtube.com/embed/M_HP8xgXhBU"
+  },
+  {
+    "imdbID": "tt8983202",
+    "Title": "Sairat",
+    "Year": "2016",
+    "Language": "Marathi",
+    "Director": "Nagraj Manjule",
+    "Actors": "Rinku Rajguru, Akash Thosar",
+    "Genre": "Romance, Drama",
+    "Plot": "In rural India, a young couple from different castes face opposition from society and family.",
+    "Poster": "https://media-cache.cinematerial.com/p/500x/mqwi4k1w/sairat-indian-movie-poster.jpg?v=1466664359",
+    "Trailer": "https://youtube.com/embed/vWZibFRQ578"
+  },
+  {
+    "imdbID": "tt4635372",
+    "Title": "Dangal",
+    "Year": "2016",
+    "Language": "Hindi",
+    "Director": "Nitesh Tiwari",
+    "Actors": "Aamir Khan, Sakshi Tanwar, Fatima Sana Shaikh",
+    "Genre": "Biography, Drama, Sport",
+    "Plot": "Former wrestler Mahavir Singh Phogat trains his daughters to become world-class wrestlers.",
+    "Poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW0c6ua6URogNfdKbgePyHzsXM7k7qEEkbSQ&s",
+    "Trailer": "https://www.youtube.com/embed/XuIVa_K59QE"
+  },
+  {
+    "imdbID": "tt7721946",
+    "Title": "Naal",
+    "Year": "2018",
+    "Language": "Marathi",
+    "Director": "Sudhakar Reddy Yakkanti",
+    "Actors": "Shrinivas Pokale, Devika Daftardar",
+    "Genre": "Drama, Family",
+    "Plot": "A mischievous eight-year-old boy discovers the truth about his identity, changing his perspective on life.",
+    "Poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLVnVIh9aPkdz4QS7gAxtc-IHC0v90W_tmPg&s",
+    "Trailer": "https://www.youtube.com/embed/0G0Mats9I7U?"
+  },
+  {
+    "imdbID": "tt0111161",
+    "Title": "The Shawshank Redemption",
+    "Year": "1994",
+    "Language": "English",
+    "Director": "Frank Darabont",
+    "Actors": "Tim Robbins, Morgan Freeman",
+    "Genre": "Drama",
+    "Plot": "Two imprisoned men bond over years, finding solace and eventual redemption through acts of common decency.",
+    "Poster": "https://m.media-amazon.com/images/I/51NiGlapXlL._AC_.jpg",
+    "Trailer": "https://www.youtube.com/embed/NmzuHjWmXOc?"
+  },
+
+  {
+    "imdbID": "tt7721946",
+    "Title": "Naal",
+    "Year": "2018",
+    "Language": "Marathi",
+    "Director": "Sudhakar Reddy Yakkanti",
+    "Actors": "Shrinivas Pokale, Devika Daftardar",
+    "Genre": "Drama, Family",
+    "Plot": "A mischievous eight-year-old boy discovers the truth about his identity, changing his perspective on life.",
+    "Poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLVnVIh9aPkdz4QS7gAxtc-IHC0v90W_tmPg&s",
+    "Trailer": "https://www.youtube.com/embed/0G0Mats9I7U?"
+  }
+
+]
